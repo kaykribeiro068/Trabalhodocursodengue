@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BARRA DE NAVEGAÇÃO */
+
+.navbar {
+    background-color: #ffffff;
+    padding: 10px 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+.navbar-nav {
+    margin-left: auto;
+    gap: 20px;
+}
+
+.nav-link {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+    font-family: serif;
+}
+
+.nav-link:hover {
+    color: white;
+    background-color: rgb(181, 0, 0);
+}
+
+.nav-link.active {
+    color: white;
+    background-color: rgb(181, 0, 0);
+}
+
+
+
+.texto1 {
+    background-color: rgb(181, 0, 0);
+    display: inline-block;
+    padding: 10px;
+    color: white;
+    margin-top: 40px;
+    margin-left: 80px;
+    font-family: serif;
+}
+
+.texto2{
+    margin-left: 80px;
+    font-family: serif;
+}
+
+.texto3{
+    font-family: serif;
+    font-size: 21px;
+    padding: 50px 50px;
+}
+
+
+/* Carrossel */
+
+#demo {
+    width: 60%;
+    margin: 5px auto;
+}
+
+.carousel-item img {
+    object-fit: contain;
+    margin-top: 40px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.carousel-indicators {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+

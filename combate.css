@@ -1,0 +1,161 @@
+/* combate */
+
+/* fonte */
+@font-face {
+    font-family: "Gagalin";
+    src: url("fonts/Gagalin-Regular.otf") format("opentype"),
+         url("fonts/Gagalin-Regular.ttf") format("truetype");
+}
+
+.combate {
+    /* mesmo fundo da emilly */
+    background-color: #f0fbff;
+    color: #10243a;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 16px 0 48px;
+}
+
+.combate *,
+.combate *::before,
+.combate *::after {
+    box-sizing: border-box;
+}
+
+/* mesma largura da emilly */
+.combate-conteudo {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* título */
+.combate-titulo {
+    margin: 32px 0 4px;
+    font-family: "Gagalin", "Trebuchet MS", Verdana, sans-serif;
+    font-size: 27px;
+    color: #e40205;
+}
+
+.combate-dica {
+    margin: 0 0 24px;
+    color: #34506b;
+}
+
+
+/* cards */
+.combate-grade {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.combate-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 16px 16px;
+    background-color: #ffffff;
+    color: #10243a;
+    border: 3px solid #b9c8c8;
+    border-radius: 14px;
+    font-family: inherit;
+    font-size: inherit;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* hover só no mouse */
+@media (hover: hover) {
+    .combate-card:hover {
+        border-color: #34506b;
+    }
+}
+
+.combate-img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.combate-texto {
+    font-family: "Gagalin", "Trebuchet MS", Verdana, sans-serif;
+    font-size: 21px;
+    line-height: 1.25;
+}
+
+/* bolinha do ✔ */
+.combate-marca {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #e40205;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 34px;
+    text-align: center;
+    visibility: hidden;
+}
+
+
+/* card marcado */
+.combate-card[aria-pressed="true"] {
+    background-color: #fff3f3;
+    border-color: #e40205;
+}
+
+.combate-card[aria-pressed="true"] .combate-marca {
+    visibility: visible;
+}
+
+.combate-card:focus-visible {
+    outline: 4px solid #10243a;
+    outline-offset: 3px;
+}
+
+
+/* aviso */
+.combate-aviso {
+    margin: 32px 0 16px;
+    padding: 16px 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    border: 3px solid #b9c8c8;
+    font-weight: bold;
+}
+
+.combate-aviso.completo {
+    border-color: #e40205;
+    background-color: #fff3f3;
+    color: #e40205;
+}
+
+.combate-rodape {
+    margin: 0;
+    font-size: 16px;
+    color: #34506b;
+}
+
+
+@media (max-width: 600px) {
+    .combate-card {
+        min-height: 250px;
+    }
+
+    .combate-img {
+        height: 140px;
+    }
+}
